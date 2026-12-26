@@ -6302,7 +6302,7 @@ class KazakhLocale(Locale):
     ]
     month_abbreviations = [
         "",
-        "Қан",
+        "Қаң",
         "Ақп",
         "Нау",
         "Сәу",
@@ -6318,7 +6318,7 @@ class KazakhLocale(Locale):
 
     day_names = [
         "",
-        "Дүйсембі",
+        "Дүйсенбі",
         "Сейсенбі",
         "Сәрсенбі",
         "Бейсенбі",

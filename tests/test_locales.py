@@ -2956,6 +2956,11 @@ class TestSinhalaLocale:
 
 @pytest.mark.usefixtures("lang_locale")
 class TestKazakhLocale:
+    def test_january_and_monday(self):
+        assert self.locale.month_abbreviation(1) == "Қаң"
+        assert self.locale.month_number("қаң") == 1
+        assert self.locale.day_name(1) == "Дүйсенбі"
+
     def test_singles_mk(self):
         assert self.locale._format_timeframe("second", 1) == "бір секунд"
         assert self.locale._format_timeframe("minute", 1) == "бір минут"
